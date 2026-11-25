@@ -1,0 +1,6 @@
+$ java Equal.java
+false
+true
+$ dotnet run Equal.cs
+True
+False

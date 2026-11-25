@@ -1,0 +1,4 @@
+$ java Copy.java
+5
+$ dotnet run Copy.cs
+1

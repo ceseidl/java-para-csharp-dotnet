@@ -1,0 +1,5 @@
+$ java Virtual.java
+Woof
+$ dotnet run Virtual.cs
+<project>\Virtual.cs(8,19): warning CS0108: 'Dog.Speak()' hides inherited member 'Animal.Speak()'. Use the new keyword if hiding was intended.
+...

@@ -1,0 +1,8 @@
+$ javac Checked.java
+Checked.java:5: error: unreported exception FileNotFoundException; must be caught or declared to be thrown
+        new FileReader("missing.txt");
+        ^
+1 error
+$ dotnet run Checked.cs
+Unhandled exception. System.IO.FileNotFoundException: Could not find file '<project>\missing.txt'.
+File name: '<project>\missing.txt'

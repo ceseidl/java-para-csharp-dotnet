@@ -1,0 +1,4 @@
+$ java Same.java
+[4, 16, 36]
+$ dotnet run Same.cs
+4, 16, 36

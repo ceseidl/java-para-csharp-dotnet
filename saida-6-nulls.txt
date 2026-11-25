@@ -1,0 +1,6 @@
+$ java Nulls.java
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "String.length()" because "<local1>" is null
+
+$ dotnet run Nulls.cs
+<project>\Nulls.cs(2,19): warning CS8602: Dereference of a possibly null reference.
+Unhandled exception. System.NullReferenceException: Object reference not set to an instance of an object.
